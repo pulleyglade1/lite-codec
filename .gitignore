@@ -1,0 +1,8 @@
+# local ignores - pulleyglade1
+bin/
+*.test
+.DS_Store
+.env.local
+*.log
+dist/
+*.swp
